@@ -1,0 +1,24 @@
+# Build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.xdv
+*.pdf
+
+example/build/*
+dist/
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
